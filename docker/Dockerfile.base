@@ -1,4 +1,4 @@
-FROM ghcr.io/cyber-dojo-languages/swift:21d7d71@sha256:800e0a24071ea6cd4f2ab4456b9d9b7b10c6b81d9cebbdc4f9d214b0104968da
+FROM ghcr.io/cyber-dojo-languages/swift:21d7d71@sha256:099ba05e64785e295d4bd4a6d300b8050415c30168f218a5f5e3232c31578e32
 LABEL maintainer=byran@adgico.co.uk
 LABEL maintainer=jon@jaggersoft.com
 
